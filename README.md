@@ -1,41 +1,28 @@
 # Kastine Augak — Official Website
 
-The source repository for the official Kastine Augak website.
+Responsive personal website built with semantic HTML, CSS Grid, Flexbox and small vanilla JavaScript. No frontend framework or external animation dependency is required.
 
-- **Live website:** https://kastineaugak.netlify.app/
-- **GitHub repository:** https://github.com/Augak/kastineaugak-website
-- **Owner:** Kastine Augak
+## Pages
+Home, About, Projects, Podcast, Contact, Privacy, Terms and Cookies.
 
-## About
+## SEO and GEO
+Per-page titles, descriptions, canonical URLs, Open Graph and Twitter preview metadata; Person, WebSite, AboutPage and PodcastSeries JSON-LD; robots.txt and sitemap.xml. Structured data is limited to information visible on the pages.
 
-A personal and professional website presenting Kastine Augak's work in software engineering, artificial intelligence, technology, innovation, educational technology and digital media.
+## Product schema
+No Product rich-result markup is included because no verified product offer, price, review or aggregate rating was supplied. Google Product snippets require eligible product-specific page content and qualifying data. Do not fabricate prices, ratings, availability or reviews. Add a dedicated product page when genuine public product details are confirmed.
 
-## Existing website migration
+## Performance and accessibility
+Fluid type and spacing, responsive layouts, reduced-motion support, keyboard-accessible mobile navigation, skip link, CSS scroll reveals, restrained perspective/hover feedback and a short entry loader. JavaScript is dependency-free.
 
-The initial site files are imported from the live Netlify website rather than from a different portfolio repository. To create the first source snapshot:
+## Assets
+Favicon and social preview SVGs are included. The portrait photograph supplied separately still needs to be uploaded as assets/kastine-augak.jpg before replacing the illustrated profile panel with the photograph.
 
-1. Open the **Actions** tab.
-2. Select **Import live Netlify site**.
-3. Select **Run workflow** on the `main` branch.
-4. Wait for the workflow to finish, then review the files and commit.
+## Production checklist
+1. Confirm the canonical domain and Netlify-to-GitHub connection.
+2. Add the approved portrait at assets/kastine-augak.jpg.
+3. Verify public profile and project URLs.
+4. Review privacy, terms and cookie text against the actual hosting, analytics, advertising and contact integrations.
+5. Run PageSpeed Insights, Rich Results Test and Search Console URL Inspection.
+6. Submit sitemap.xml in Search Console after deployment.
 
-The workflow mirrors the publicly accessible website pages and their same-domain assets into this repository. It does not change or redeploy the live Netlify website.
-
-If GitHub blocks the workflow from committing, open **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**, and save.
-
-## Development principles
-
-- Preserve existing pages, content, URLs and working features.
-- Keep the site mobile-first, accessible and fast on low-end Android devices.
-- Optimize images, SVGs, CSS and JavaScript without removing useful content.
-- Maintain canonical URLs, sitemap, robots.txt and structured data carefully.
-- Test changes before publishing them to the live site.
-
-## Deployment
-
-The live website remains hosted on Netlify. Connecting this repository to the existing Netlify site is a separate step and should be done only after the imported source has been reviewed.
-
-## Author
-
-**Kastine Augak**  
-Technology · Innovation · Research · Digital Media
+This branch does not change the live Netlify site until merged and connected to the existing deployment.
