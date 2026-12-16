@@ -1,3 +1,12 @@
+<p align='center'><img src='docs/brand/banner.svg' alt='Software & learning portfolio banner' width='100%'></p>
+<p align='center'><img src='docs/brand/mark.svg' alt='Software & learning portfolio mark' width='52'></p>
+
+## Live-site screenshot
+
+![Homepage captured from https://kastineaugak.netlify.app/ on 2026-12-16](docs/screenshots/screenshot_fc8083ed.png)
+
+<sub>Genuine browser capture of the public page at https://kastineaugak.netlify.app/, captured 2026-12-16. It documents appearance only, not a build or deployment artifact.</sub>
+
 # Kastine Augak — Official Website
 
 The source repository for the official Kastine Augak website.
@@ -37,5 +46,5 @@ The live website remains hosted on Netlify. Connecting this repository to the ex
 
 ## Author
 
-**Kastine Augak**  
+**Kastine Augak**
 Technology · Innovation · Research · Digital Media
